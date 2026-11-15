@@ -9,20 +9,6 @@ X-WR-CALDESC:Eventos de cibersegurança\, privacidade e LGPD no Brasil. Mantido 
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:bsides-brasilia-2026@eventos-infosec-privacidade-brasil
-DTSTAMP:20261109T000000Z
-LAST-MODIFIED:20261109T000000Z
-DTSTART;VALUE=DATE:20261114
-DTEND;VALUE=DATE:20261115
-SUMMARY:BSides Brasília 2026
-LOCATION:CEUB (Asa Norte)\, Brasília/DF
-DESCRIPTION:Cibersegurança · Presencial · Pago\nConferência comunitári
- a de segurança com palestras e CTF.\nSite: https://bsidesbsb.com\nFonte d
- a data: https://bsidesbsb.com
-URL:https://bsidesbsb.com
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:bhack-2026@eventos-infosec-privacidade-brasil
 DTSTAMP:20261109T000000Z
 LAST-MODIFIED:20261109T000000Z

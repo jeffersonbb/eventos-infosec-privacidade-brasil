@@ -2,22 +2,6 @@
   "revisado_em": "2026-11-09",
   "eventos": [
     {
-      "id": "bsides-brasilia-2026",
-      "nome": "BSides Brasília 2026",
-      "inicio": "2026-11-14",
-      "fim": "2026-11-14",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "local": "CEUB (Asa Norte)",
-      "formato": "Presencial",
-      "entrada": "Pago",
-      "tema": "Cibersegurança",
-      "resumo": "Conferência comunitária de segurança com palestras e CTF.",
-      "site": "https://bsidesbsb.com",
-      "fonte": "https://bsidesbsb.com",
-      "verificado_em": "2026-11-09"
-    },
-    {
       "id": "bhack-2026",
       "nome": "BHack Conference 2026",
       "inicio": "2026-11-28",
