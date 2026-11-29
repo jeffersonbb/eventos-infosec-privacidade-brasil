@@ -24,7 +24,7 @@ O Google Agenda pode levar algumas horas para buscar as atualizações.
 ## Próximos eventos
 
 <!-- TABELA:INICIO -->
-_Última revisão das fontes: 09/11/2026 · 11 eventos com data confirmada._
+_Última revisão das fontes: 29/11/2026 · 13 eventos com data confirmada._
 
 ### Novembro de 2026
 
@@ -55,7 +55,7 @@ _Última revisão das fontes: 09/11/2026 · 11 eventos com data confirmada._
 
 | Evento | Data | Local | Formato | Entrada | Tema | Chamada de palestras |
 |---|---|---|---|---|---|---|
-| [CybersecGO 2027](https://cybersecgo.com.br/) | 06 a 07/05/2027 | Centro de Convenções de Goiânia, Goiânia/GO | Presencial | Pago | Cibersegurança | – |
+| [CybersecGO 2027](https://cybersecgo.com.br/) | 06 a 07/05/2027 | Centro de Convenções de Goiânia, Goiânia/GO | Presencial | Pago | Cibersegurança | [até 28/02/2027](https://cybersecgo.com.br/) |
 
 ### Junho de 2027
 
@@ -70,12 +70,19 @@ _Última revisão das fontes: 09/11/2026 · 11 eventos com data confirmada._
 | Evento | Data | Local | Formato | Entrada | Tema | Chamada de palestras |
 |---|---|---|---|---|---|---|
 | [Conferência Gartner Cibersegurança & Gestão de Risco 2027](https://www.gartner.com/pt-br/conferences/la/security-risk-management-brazil) | 03 a 04/08/2027 | Hotel WTC Sheraton, São Paulo/SP | Presencial | Pago | Cibersegurança | – |
+| [Febraban Tech 2027](https://febrabantech.febraban.org.br/) | 24 a 26/08/2027 | Distrito Anhembi, São Paulo/SP | Presencial | Pago | Cibersegurança | – |
 
 ### Setembro de 2027
 
 | Evento | Data | Local | Formato | Entrada | Tema | Chamada de palestras |
 |---|---|---|---|---|---|---|
 | [Conferência Gartner CIO & IT Executive 2027](https://www.gartner.com/en/conferences/la/cio-brazil) | 21 a 23/09/2027 | Sheraton São Paulo WTC Hotel, São Paulo/SP | Presencial | Pago | Cibersegurança | – |
+
+### Outubro de 2027
+
+| Evento | Data | Local | Formato | Entrada | Tema | Chamada de palestras |
+|---|---|---|---|---|---|---|
+| [Cyber Security Summit Brasil 2027](https://www.cybersecuritysummit.com.br/) | 18 a 19/10/2027 | A ser anunciado, São Paulo/SP | Presencial | Inscrição sujeita a aprovação | Cibersegurança | – |
 
 ### Próximas edições com data a confirmar
 
@@ -84,16 +91,15 @@ Eventos recorrentes cuja próxima data ainda não foi anunciada oficialmente. El
 | Evento | Previsão | Local | Tema |
 |---|---|---|---|
 | [BSides Curitiba 2027](https://infosec-conferences.com/event/20261017-bsides-curitiba-2026/) | Outubro (edição de 2026 em 17/10) | Curitiba/PR | Cibersegurança |
-| [BSides Rio de Janeiro 2027](https://bsides.rio.br/) | Março ou abril (calendário BSides Global indica 03/04/2027; site oficial ainda sem data) | Rio de Janeiro/RJ | Cibersegurança |
+| [BSides Rio de Janeiro 2027](https://bsides.rio.br/) | Março ou abril (edição de 2026 em 28/03); site oficial diz "informações em breve" | Rio de Janeiro/RJ | Cibersegurança |
 | [BSides São Paulo 2027](https://infosec-conferences.com/event/20260516-bsides-sao-paulo-2026/) | Maio (edição de 2026 em maio) | São Paulo/SP | Cibersegurança |
 | [CNPPD 2027](https://apdados.org/) | Maio (edição 2026 em 8 e 9/05, UNIP Campus Norte, com transmissão online) | São Paulo/SP | Privacidade |
 | [CPDP LatAm 2027](https://cpdp.lat/) | Agosto (edição de 2026 em 12 e 13/08) | Rio de Janeiro/RJ | Privacidade |
-| [Cyber Security Summit Brasil 2027](https://infosec-conferences.com/event/20261005-cyber-security-summit-brasil-2026/) | Outubro (edição de 2026 em 05 e 06/10) | São Paulo/SP | Cibersegurança |
 | [Encontro ANPD de Encarregados 2027](https://www.gov.br/anpd/) | Agosto (3º encontro em 19/08/2026, presencial com transmissão) | Brasília/DF | Privacidade |
-| [Febraban Tech 2027](https://febrabantech.febraban.org.br/) | Sem data; organização indica permanência no Distrito Anhembi (edição de 2026 de 24 a 26/08) | São Paulo/SP | Cibersegurança |
-| [H2HC 2026](https://eventos.justcyber.com.br/en/eventos/h2hc-2026) | Novembro (agenda JustCyber cita nov/2026, sem dia confirmado) | São Paulo/SP | Cibersegurança |
+| [H2HC 2026](https://eventos.justcyber.com.br/en/eventos/h2hc-2026) | Sem data confirmada; nenhuma data oficial da edição 2026 encontrada até 29/11/2026 | São Paulo/SP | Cibersegurança |
 | [Hacker Rangers Experience (HRXP) 2027](https://hackerrangersexperience.com/) | Outubro (edição 2026 em 15/10, Hotel Panamby) | São Paulo/SP | Cibersegurança |
 | [Mind The Sec 2027](https://www.mindthesec.com.br/) | Setembro (edição de 2026 de 15 a 17/09); pré-reserva e call for papers 2027 no site | São Paulo/SP | Cibersegurança |
+| [Nullbyte Security Conference 2027](https://nullbyte-con.org/) | Novembro (11ª edição; agregador cita nov/2027, sem dia confirmado) | Salvador/BA | Cibersegurança |
 | [Rio Innovation Week 2027](https://rioinnovationweek.com.br/) | Agosto | Rio de Janeiro/RJ | Cibersegurança e Privacidade |
 | [Roadsec São Paulo 2027](https://eventos.justcyber.com.br/eventos/roadsec-2026/) | Outubro (edição de 2026 em outubro) | São Paulo/SP | Cibersegurança |
 | [SBSeg 2027](https://sbseg.sbc.org.br/) | Setembro (edição de 2026 em Búzios/RJ) | A definir/BR | Cibersegurança |

@@ -1,5 +1,5 @@
 {
-  "revisado_em": "2026-11-09",
+  "revisado_em": "2026-11-29",
   "eventos": [
     {
       "id": "bhack-2026",
@@ -31,7 +31,7 @@
       "resumo": "Conferência comunitária e gratuita de segurança e hacking, com villages.",
       "site": "https://307c.tmp.br/",
       "fonte": "https://307c.tmp.br/",
-      "verificado_em": "2026-11-09"
+      "verificado_em": "2026-11-29"
     },
     {
       "id": "data-privacy-global-conference-2026",
@@ -60,10 +60,10 @@
       "formato": "Presencial",
       "entrada": "Pago",
       "tema": "Privacidade",
-      "resumo": "Encontro anual de DPOs e profissionais de privacidade organizado pela DPOnet no Dia Internacional da Proteção de Dados.",
+      "resumo": "Encontro anual de DPOs e profissionais de privacidade organizado pela DPOnet no Dia Internacional da Proteção de Dados; lote 2 até 15/12/2026.",
       "site": "https://dpoday.com.br/",
       "fonte": "https://dpoday.com.br/",
-      "verificado_em": "2026-11-09"
+      "verificado_em": "2026-11-29"
     },
     {
       "id": "secops-summit-2027",
@@ -79,7 +79,7 @@
       "resumo": "Evento de segurança e tecnologia de Porto Alegre, com palcos simultâneos e feira.",
       "site": "https://secopssummit.com.br/",
       "fonte": "https://secopssummit.com.br/",
-      "verificado_em": "2026-11-09"
+      "verificado_em": "2026-11-29"
     },
     {
       "id": "cybersecgo-2027",
@@ -95,7 +95,11 @@
       "resumo": "Conferência de cibersegurança de Goiás; 1º lote até 31/01/2027.",
       "site": "https://cybersecgo.com.br/",
       "fonte": "https://cybersecgo.com.br/",
-      "verificado_em": "2026-11-09"
+      "verificado_em": "2026-11-29",
+      "cfp": {
+        "url": "https://cybersecgo.com.br/",
+        "prazo": "2027-02-28"
+      }
     },
     {
       "id": "cybersecfest-belo-horizonte-2027",
@@ -159,6 +163,22 @@
       "verificado_em": "2026-11-09"
     },
     {
+      "id": "febraban-tech-2027",
+      "nome": "Febraban Tech 2027",
+      "inicio": "2027-08-24",
+      "fim": "2027-08-26",
+      "cidade": "São Paulo",
+      "uf": "SP",
+      "local": "Distrito Anhembi",
+      "formato": "Presencial",
+      "entrada": "Pago",
+      "tema": "Cibersegurança",
+      "resumo": "Congresso de tecnologia e inovação do setor financeiro, com conteúdo de cibersegurança e fraudes.",
+      "site": "https://febrabantech.febraban.org.br/",
+      "fonte": "https://www.letsmoney.com.br/noticias/febraban-tech-2027-lancamento-estandes-reservados/",
+      "verificado_em": "2026-11-29"
+    },
+    {
       "id": "gartner-cio-brasil-2027",
       "nome": "Conferência Gartner CIO & IT Executive 2027",
       "inicio": "2027-09-21",
@@ -173,12 +193,28 @@
       "fonte": "https://www.gartner.com/en/conferences/la/cio-brazil/venue-travel",
       "verificado_em": "2026-11-09",
       "local": "Sheraton São Paulo WTC Hotel"
+    },
+    {
+      "id": "cyber-security-summit-brasil-2027",
+      "nome": "Cyber Security Summit Brasil 2027",
+      "inicio": "2027-10-18",
+      "fim": "2027-10-19",
+      "cidade": "São Paulo",
+      "uf": "SP",
+      "local": "A ser anunciado",
+      "formato": "Presencial",
+      "entrada": "Inscrição sujeita a aprovação",
+      "tema": "Cibersegurança",
+      "resumo": "11ª edição do encontro de líderes de segurança do Grupo Summit.",
+      "site": "https://www.cybersecuritysummit.com.br/",
+      "fonte": "https://www.cybersecuritysummit.com.br/en",
+      "verificado_em": "2026-11-29"
     }
   ],
   "a_confirmar": [
     {
       "nome": "BSides Rio de Janeiro 2027",
-      "previsao": "Março ou abril (calendário BSides Global indica 03/04/2027; site oficial ainda sem data)",
+      "previsao": "Março ou abril (edição de 2026 em 28/03); site oficial diz \"informações em breve\"",
       "cidade": "Rio de Janeiro",
       "uf": "RJ",
       "tema": "Cibersegurança",
@@ -225,14 +261,6 @@
       "site": "https://www.mindthesec.com.br/"
     },
     {
-      "nome": "Febraban Tech 2027",
-      "previsao": "Sem data; organização indica permanência no Distrito Anhembi (edição de 2026 de 24 a 26/08)",
-      "cidade": "São Paulo",
-      "uf": "SP",
-      "tema": "Cibersegurança",
-      "site": "https://febrabantech.febraban.org.br/"
-    },
-    {
       "nome": "SBSeg 2027",
       "previsao": "Setembro (edição de 2026 em Búzios/RJ)",
       "cidade": "A definir",
@@ -274,7 +302,7 @@
     },
     {
       "nome": "H2HC 2026",
-      "previsao": "Novembro (agenda JustCyber cita nov/2026, sem dia confirmado)",
+      "previsao": "Sem data confirmada; nenhuma data oficial da edição 2026 encontrada até 29/11/2026",
       "cidade": "São Paulo",
       "uf": "SP",
       "tema": "Cibersegurança",
@@ -287,14 +315,6 @@
       "uf": "SP",
       "tema": "Cibersegurança",
       "site": "https://securityleaders.com.br/eventos/"
-    },
-    {
-      "nome": "Cyber Security Summit Brasil 2027",
-      "previsao": "Outubro (edição de 2026 em 05 e 06/10)",
-      "cidade": "São Paulo",
-      "uf": "SP",
-      "tema": "Cibersegurança",
-      "site": "https://infosec-conferences.com/event/20261005-cyber-security-summit-brasil-2026/"
     },
     {
       "nome": "BSides São Paulo 2027",
@@ -319,6 +339,14 @@
       "uf": "SP",
       "tema": "Cibersegurança",
       "site": "https://eventos.justcyber.com.br/eventos/roadsec-2026/"
+    },
+    {
+      "nome": "Nullbyte Security Conference 2027",
+      "previsao": "Novembro (11ª edição; agregador cita nov/2027, sem dia confirmado)",
+      "cidade": "Salvador",
+      "uf": "BA",
+      "tema": "Cibersegurança",
+      "site": "https://nullbyte-con.org/"
     }
   ]
 }

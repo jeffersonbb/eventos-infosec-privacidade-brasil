@@ -25,8 +25,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:307c-2026@eventos-infosec-privacidade-brasil
-DTSTAMP:20261109T000000Z
-LAST-MODIFIED:20261109T000000Z
+DTSTAMP:20261129T000000Z
+LAST-MODIFIED:20261129T000000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261207
 SUMMARY:307 Temporary Security Conference (307c) 2026
@@ -53,23 +53,23 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dpoday-2027@eventos-infosec-privacidade-brasil
-DTSTAMP:20261109T000000Z
-LAST-MODIFIED:20261109T000000Z
+DTSTAMP:20261129T000000Z
+LAST-MODIFIED:20261129T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:DPOday 2027
 LOCATION:Cubo Itaú (Vila Olímpia)\, São Paulo/SP
 DESCRIPTION:Privacidade · Presencial · Pago\nEncontro anual de DPOs e pro
  fissionais de privacidade organizado pela DPOnet no Dia Internacional da P
- roteção de Dados.\nSite: https://dpoday.com.br/\nFonte da data: https://
- dpoday.com.br/
+ roteção de Dados\; lote 2 até 15/12/2026.\nSite: https://dpoday.com.br/
+ \nFonte da data: https://dpoday.com.br/
 URL:https://dpoday.com.br/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:secops-summit-2027@eventos-infosec-privacidade-brasil
-DTSTAMP:20261109T000000Z
-LAST-MODIFIED:20261109T000000Z
+DTSTAMP:20261129T000000Z
+LAST-MODIFIED:20261129T000000Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270305
 SUMMARY:SecOps Summit 2027
@@ -82,15 +82,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cybersecgo-2027@eventos-infosec-privacidade-brasil
-DTSTAMP:20261109T000000Z
-LAST-MODIFIED:20261109T000000Z
+DTSTAMP:20261129T000000Z
+LAST-MODIFIED:20261129T000000Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270508
 SUMMARY:CybersecGO 2027
 LOCATION:Centro de Convenções de Goiânia\, Goiânia/GO
 DESCRIPTION:Cibersegurança · Presencial · Pago\nConferência de ciberseg
- urança de Goiás\; 1º lote até 31/01/2027.\nSite: https://cybersecgo.co
- m.br/\nFonte da data: https://cybersecgo.com.br/
+ urança de Goiás\; 1º lote até 31/01/2027.\nChamada de palestras: https
+ ://cybersecgo.com.br/ (prazo 28/02/2027)\nSite: https://cybersecgo.com.br/
+ \nFonte da data: https://cybersecgo.com.br/
 URL:https://cybersecgo.com.br/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -153,6 +154,22 @@ URL:https://www.gartner.com/pt-br/conferences/la/security-risk-management-b
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:febraban-tech-2027@eventos-infosec-privacidade-brasil
+DTSTAMP:20261129T000000Z
+LAST-MODIFIED:20261129T000000Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270827
+SUMMARY:Febraban Tech 2027
+LOCATION:Distrito Anhembi\, São Paulo/SP
+DESCRIPTION:Cibersegurança · Presencial · Pago\nCongresso de tecnologia 
+ e inovação do setor financeiro\, com conteúdo de cibersegurança e frau
+ des.\nSite: https://febrabantech.febraban.org.br/\nFonte da data: https://
+ www.letsmoney.com.br/noticias/febraban-tech-2027-lancamento-estandes-reser
+ vados/
+URL:https://febrabantech.febraban.org.br/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:gartner-cio-brasil-2027@eventos-infosec-privacidade-brasil
 DTSTAMP:20261109T000000Z
 LAST-MODIFIED:20261109T000000Z
@@ -165,6 +182,21 @@ DESCRIPTION:Cibersegurança · Presencial · Pago\nEvento de TI corporativa
  s://www.gartner.com/en/conferences/la/cio-brazil\nFonte da data: https://w
  ww.gartner.com/en/conferences/la/cio-brazil/venue-travel
 URL:https://www.gartner.com/en/conferences/la/cio-brazil
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyber-security-summit-brasil-2027@eventos-infosec-privacidade-brasil
+DTSTAMP:20261129T000000Z
+LAST-MODIFIED:20261129T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271020
+SUMMARY:Cyber Security Summit Brasil 2027
+LOCATION:A ser anunciado\, São Paulo/SP
+DESCRIPTION:Cibersegurança · Presencial · Inscrição sujeita a aprovaç
+ ão\n11ª edição do encontro de líderes de segurança do Grupo Summit.\
+ nSite: https://www.cybersecuritysummit.com.br/\nFonte da data: https://www
+ .cybersecuritysummit.com.br/en
+URL:https://www.cybersecuritysummit.com.br/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
