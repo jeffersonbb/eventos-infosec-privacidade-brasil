@@ -9,21 +9,6 @@ X-WR-CALDESC:Eventos de cibersegurança\, privacidade e LGPD no Brasil. Mantido 
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:bhack-2026@eventos-infosec-privacidade-brasil
-DTSTAMP:20261109T000000Z
-LAST-MODIFIED:20261109T000000Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261130
-SUMMARY:BHack Conference 2026
-LOCATION:MinasCentro\, Belo Horizonte/MG
-DESCRIPTION:Cibersegurança · Presencial · Pago\nConferência de seguran
- ça da informação e hacking de Belo Horizonte.\nSite: https://www.bhack.
- com.br\nFonte da data: https://www.sympla.com.br/evento/bhack-conference-2
- 026/3376844
-URL:https://www.bhack.com.br
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:307c-2026@eventos-infosec-privacidade-brasil
 DTSTAMP:20261129T000000Z
 LAST-MODIFIED:20261129T000000Z
@@ -53,8 +38,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dpoday-2027@eventos-infosec-privacidade-brasil
-DTSTAMP:20261129T000000Z
-LAST-MODIFIED:20261129T000000Z
+DTSTAMP:20261130T000000Z
+LAST-MODIFIED:20261130T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:DPOday 2027

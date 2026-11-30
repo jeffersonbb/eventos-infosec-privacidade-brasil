@@ -1,22 +1,6 @@
 {
-  "revisado_em": "2026-11-29",
+  "revisado_em": "2026-11-30",
   "eventos": [
-    {
-      "id": "bhack-2026",
-      "nome": "BHack Conference 2026",
-      "inicio": "2026-11-28",
-      "fim": "2026-11-29",
-      "cidade": "Belo Horizonte",
-      "uf": "MG",
-      "local": "MinasCentro",
-      "formato": "Presencial",
-      "entrada": "Pago",
-      "tema": "Cibersegurança",
-      "resumo": "Conferência de segurança da informação e hacking de Belo Horizonte.",
-      "site": "https://www.bhack.com.br",
-      "fonte": "https://www.sympla.com.br/evento/bhack-conference-2026/3376844",
-      "verificado_em": "2026-11-09"
-    },
     {
       "id": "307c-2026",
       "nome": "307 Temporary Security Conference (307c) 2026",
@@ -63,7 +47,7 @@
       "resumo": "Encontro anual de DPOs e profissionais de privacidade organizado pela DPOnet no Dia Internacional da Proteção de Dados; lote 2 até 15/12/2026.",
       "site": "https://dpoday.com.br/",
       "fonte": "https://dpoday.com.br/",
-      "verificado_em": "2026-11-29"
+      "verificado_em": "2026-11-30"
     },
     {
       "id": "secops-summit-2027",

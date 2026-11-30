@@ -24,13 +24,7 @@ O Google Agenda pode levar algumas horas para buscar as atualizações.
 ## Próximos eventos
 
 <!-- TABELA:INICIO -->
-_Última revisão das fontes: 29/11/2026 · 13 eventos com data confirmada._
-
-### Novembro de 2026
-
-| Evento | Data | Local | Formato | Entrada | Tema | Chamada de palestras |
-|---|---|---|---|---|---|---|
-| [BHack Conference 2026](https://www.bhack.com.br) | 28 a 29/11/2026 | MinasCentro, Belo Horizonte/MG | Presencial | Pago | Cibersegurança | – |
+_Última revisão das fontes: 30/11/2026 · 12 eventos com data confirmada._
 
 ### Dezembro de 2026
 
