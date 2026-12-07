@@ -9,20 +9,6 @@ X-WR-CALDESC:Eventos de cibersegurança\, privacidade e LGPD no Brasil. Mantido 
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:307c-2026@eventos-infosec-privacidade-brasil
-DTSTAMP:20261129T000000Z
-LAST-MODIFIED:20261129T000000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261207
-SUMMARY:307 Temporary Security Conference (307c) 2026
-LOCATION:PUC-SP\, campus Consolação\, São Paulo/SP
-DESCRIPTION:Cibersegurança · Presencial · Gratuito\nConferência comunit
- ária e gratuita de segurança e hacking\, com villages.\nSite: https://30
- 7c.tmp.br/\nFonte da data: https://307c.tmp.br/
-URL:https://307c.tmp.br/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:data-privacy-global-conference-2026@eventos-infosec-privacidade-brasil
 DTSTAMP:20261109T000000Z
 LAST-MODIFIED:20261109T000000Z
@@ -38,8 +24,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dpoday-2027@eventos-infosec-privacidade-brasil
-DTSTAMP:20261130T000000Z
-LAST-MODIFIED:20261130T000000Z
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:DPOday 2027
@@ -63,6 +49,22 @@ DESCRIPTION:Cibersegurança · Presencial · Pago\nEvento de segurança e t
  ecnologia de Porto Alegre\, com palcos simultâneos e feira.\nSite: https:
  //secopssummit.com.br/\nFonte da data: https://secopssummit.com.br/
 URL:https://secopssummit.com.br/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:security-leaders-brasilia-2027@eventos-infosec-privacidade-brasil
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:Security Leaders Brasília 2027
+LOCATION:Windsor Plaza Brasília Hotel\, Brasília/DF
+DESCRIPTION:Cibersegurança · Presencial · Gratuito para C-levels (creden
+ cial VIP) e pago (credencial PASS)\nEdição regional do congresso Securit
+ y Leaders para líderes de segurança da informação.\nSite: https://secu
+ rityleaders.com.br/eventos/\nFonte da data: https://securityleaders.com.br
+ /eventos/security-leaders-brasilia-2027/
+URL:https://securityleaders.com.br/eventos/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -182,6 +184,20 @@ DESCRIPTION:Cibersegurança · Presencial · Inscrição sujeita a aprovaç
  nSite: https://www.cybersecuritysummit.com.br/\nFonte da data: https://www
  .cybersecuritysummit.com.br/en
 URL:https://www.cybersecuritysummit.com.br/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nullbyte-2027@eventos-infosec-privacidade-brasil
+DTSTAMP:20261207T000000Z
+LAST-MODIFIED:20261207T000000Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+SUMMARY:Nullbyte Security Conference 2027
+LOCATION:Museu Geológico da Bahia (Vitória)\, Salvador/BA
+DESCRIPTION:Cibersegurança · Presencial · Pago\n12ª edição da confer
+ ência hacker de Salvador.\nSite: https://nullbyte-con.org/\nFonte da data
+ : https://nullbyte-con.org/
+URL:https://nullbyte-con.org/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

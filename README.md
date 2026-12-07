@@ -24,13 +24,12 @@ O Google Agenda pode levar algumas horas para buscar as atualizações.
 ## Próximos eventos
 
 <!-- TABELA:INICIO -->
-_Última revisão das fontes: 30/11/2026 · 12 eventos com data confirmada._
+_Última revisão das fontes: 07/12/2026 · 13 eventos com data confirmada._
 
 ### Dezembro de 2026
 
 | Evento | Data | Local | Formato | Entrada | Tema | Chamada de palestras |
 |---|---|---|---|---|---|---|
-| [307 Temporary Security Conference (307c) 2026](https://307c.tmp.br/) | 05 a 06/12/2026 | PUC-SP, campus Consolação, São Paulo/SP | Presencial | Gratuito | Cibersegurança | – |
 | [Data Privacy Global Conference 2026](https://dpgconference.com.br/) | 07 a 08/12/2026 | ESPM Vila Mariana, São Paulo/SP | Presencial | Pago | Privacidade | – |
 
 ### Janeiro de 2027
@@ -44,6 +43,7 @@ _Última revisão das fontes: 30/11/2026 · 12 eventos com data confirmada._
 | Evento | Data | Local | Formato | Entrada | Tema | Chamada de palestras |
 |---|---|---|---|---|---|---|
 | [SecOps Summit 2027](https://secopssummit.com.br/) | 02 a 04/03/2027 | Centro de Eventos FIERGS, Porto Alegre/RS | Presencial | Pago | Cibersegurança | – |
+| [Security Leaders Brasília 2027](https://securityleaders.com.br/eventos/) | 10/03/2027 | Windsor Plaza Brasília Hotel, Brasília/DF | Presencial | Gratuito para C-levels (credencial VIP) e pago (credencial PASS) | Cibersegurança | – |
 
 ### Maio de 2027
 
@@ -78,6 +78,12 @@ _Última revisão das fontes: 30/11/2026 · 12 eventos com data confirmada._
 |---|---|---|---|---|---|---|
 | [Cyber Security Summit Brasil 2027](https://www.cybersecuritysummit.com.br/) | 18 a 19/10/2027 | A ser anunciado, São Paulo/SP | Presencial | Inscrição sujeita a aprovação | Cibersegurança | – |
 
+### Novembro de 2027
+
+| Evento | Data | Local | Formato | Entrada | Tema | Chamada de palestras |
+|---|---|---|---|---|---|---|
+| [Nullbyte Security Conference 2027](https://nullbyte-con.org/) | 06/11/2027 | Museu Geológico da Bahia (Vitória), Salvador/BA | Presencial | Pago | Cibersegurança | – |
+
 ### Próximas edições com data a confirmar
 
 Eventos recorrentes cuja próxima data ainda não foi anunciada oficialmente. Eles não entram no calendário até a confirmação.
@@ -93,7 +99,6 @@ Eventos recorrentes cuja próxima data ainda não foi anunciada oficialmente. El
 | [H2HC 2026](https://eventos.justcyber.com.br/en/eventos/h2hc-2026) | Sem data confirmada; nenhuma data oficial da edição 2026 encontrada até 29/11/2026 | São Paulo/SP | Cibersegurança |
 | [Hacker Rangers Experience (HRXP) 2027](https://hackerrangersexperience.com/) | Outubro (edição 2026 em 15/10, Hotel Panamby) | São Paulo/SP | Cibersegurança |
 | [Mind The Sec 2027](https://www.mindthesec.com.br/) | Setembro (edição de 2026 de 15 a 17/09); pré-reserva e call for papers 2027 no site | São Paulo/SP | Cibersegurança |
-| [Nullbyte Security Conference 2027](https://nullbyte-con.org/) | Novembro (11ª edição; agregador cita nov/2027, sem dia confirmado) | Salvador/BA | Cibersegurança |
 | [Rio Innovation Week 2027](https://rioinnovationweek.com.br/) | Agosto | Rio de Janeiro/RJ | Cibersegurança e Privacidade |
 | [Roadsec São Paulo 2027](https://eventos.justcyber.com.br/eventos/roadsec-2026/) | Outubro (edição de 2026 em outubro) | São Paulo/SP | Cibersegurança |
 | [SBSeg 2027](https://sbseg.sbc.org.br/) | Setembro (edição de 2026 em Búzios/RJ) | A definir/BR | Cibersegurança |
