@@ -24,13 +24,7 @@ O Google Agenda pode levar algumas horas para buscar as atualizações.
 ## Próximos eventos
 
 <!-- TABELA:INICIO -->
-_Última revisão das fontes: 07/12/2026 · 13 eventos com data confirmada._
-
-### Dezembro de 2026
-
-| Evento | Data | Local | Formato | Entrada | Tema | Chamada de palestras |
-|---|---|---|---|---|---|---|
-| [Data Privacy Global Conference 2026](https://dpgconference.com.br/) | 07 a 08/12/2026 | ESPM Vila Mariana, São Paulo/SP | Presencial | Pago | Privacidade | – |
+_Última revisão das fontes: 07/12/2026 · 12 eventos com data confirmada._
 
 ### Janeiro de 2027
 
