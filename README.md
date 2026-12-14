@@ -24,7 +24,7 @@ O Google Agenda pode levar algumas horas para buscar as atualizações.
 ## Próximos eventos
 
 <!-- TABELA:INICIO -->
-_Última revisão das fontes: 07/12/2026 · 12 eventos com data confirmada._
+_Última revisão das fontes: 14/12/2026 · 16 eventos com data confirmada._
 
 ### Janeiro de 2027
 
@@ -38,6 +38,15 @@ _Última revisão das fontes: 07/12/2026 · 12 eventos com data confirmada._
 |---|---|---|---|---|---|---|
 | [SecOps Summit 2027](https://secopssummit.com.br/) | 02 a 04/03/2027 | Centro de Eventos FIERGS, Porto Alegre/RS | Presencial | Pago | Cibersegurança | – |
 | [Security Leaders Brasília 2027](https://securityleaders.com.br/eventos/) | 10/03/2027 | Windsor Plaza Brasília Hotel, Brasília/DF | Presencial | Gratuito para C-levels (credencial VIP) e pago (credencial PASS) | Cibersegurança | – |
+| [BSides Rio de Janeiro 2027](https://bsides.rio.br/) | 20/03/2027 | A divulgar, Rio de Janeiro/RJ | Presencial | A divulgar | Cibersegurança | – |
+
+### Abril de 2027
+
+| Evento | Data | Local | Formato | Entrada | Tema | Chamada de palestras |
+|---|---|---|---|---|---|---|
+| [Hack in Cariri 2027](https://hackincariri.com.br/) | 03/04/2027 | A divulgar, Juazeiro do Norte/CE | Presencial | Inscrição pelo site | Cibersegurança | – |
+| [0xE Hacker Conference 2027](https://doity.com.br/0xe-hacker-conference-2027) | 10/04/2027 | Maceió Atlantic Suites, Maceió/AL | Presencial | Inscrição pelo Doity | Cibersegurança | – |
+| [GYN Hacker Conference (GHC) 2027](https://gynhc.com.br/) | 17/04/2027 | A anunciar, Goiânia/GO | Presencial | Ingressos pela Hub Connect Eventos | Cibersegurança | [aberta](https://gynhc.com.br/call-for-papers/) |
 
 ### Maio de 2027
 
@@ -85,7 +94,6 @@ Eventos recorrentes cuja próxima data ainda não foi anunciada oficialmente. El
 | Evento | Previsão | Local | Tema |
 |---|---|---|---|
 | [BSides Curitiba 2027](https://infosec-conferences.com/event/20261017-bsides-curitiba-2026/) | Outubro (edição de 2026 em 17/10) | Curitiba/PR | Cibersegurança |
-| [BSides Rio de Janeiro 2027](https://bsides.rio.br/) | Março ou abril (edição de 2026 em 28/03); site oficial diz "informações em breve" | Rio de Janeiro/RJ | Cibersegurança |
 | [BSides São Paulo 2027](https://infosec-conferences.com/event/20260516-bsides-sao-paulo-2026/) | Maio (edição de 2026 em maio) | São Paulo/SP | Cibersegurança |
 | [CNPPD 2027](https://apdados.org/) | Maio (edição 2026 em 8 e 9/05, UNIP Campus Norte, com transmissão online) | São Paulo/SP | Privacidade |
 | [CPDP LatAm 2027](https://cpdp.lat/) | Agosto (edição de 2026 em 12 e 13/08) | Rio de Janeiro/RJ | Privacidade |

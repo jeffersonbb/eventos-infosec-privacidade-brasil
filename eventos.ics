@@ -10,16 +10,16 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:dpoday-2027@eventos-infosec-privacidade-brasil
-DTSTAMP:20261207T000000Z
-LAST-MODIFIED:20261207T000000Z
+DTSTAMP:20261214T000000Z
+LAST-MODIFIED:20261214T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:DPOday 2027
 LOCATION:Cubo Itaú (Vila Olímpia)\, São Paulo/SP
 DESCRIPTION:Privacidade · Presencial · Pago\nEncontro anual de DPOs e pro
  fissionais de privacidade organizado pela DPOnet no Dia Internacional da P
- roteção de Dados\; lote 2 até 15/12/2026.\nSite: https://dpoday.com.br/
- \nFonte da data: https://dpoday.com.br/
+ roteção de Dados\; lote 2 (R$ 1.780) até 15/12/2026.\nSite: https://dpo
+ day.com.br/\nFonte da data: https://dpoday.com.br/
 URL:https://dpoday.com.br/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -39,8 +39,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:security-leaders-brasilia-2027@eventos-infosec-privacidade-brasil
-DTSTAMP:20261207T000000Z
-LAST-MODIFIED:20261207T000000Z
+DTSTAMP:20261214T000000Z
+LAST-MODIFIED:20261214T000000Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:Security Leaders Brasília 2027
@@ -51,6 +51,67 @@ DESCRIPTION:Cibersegurança · Presencial · Gratuito para C-levels (creden
  rityleaders.com.br/eventos/\nFonte da data: https://securityleaders.com.br
  /eventos/security-leaders-brasilia-2027/
 URL:https://securityleaders.com.br/eventos/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bsides-rio-2027@eventos-infosec-privacidade-brasil
+DTSTAMP:20261214T000000Z
+LAST-MODIFIED:20261214T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:BSides Rio de Janeiro 2027
+LOCATION:A divulgar\, Rio de Janeiro/RJ
+DESCRIPTION:Cibersegurança · Presencial · A divulgar\nConferência comun
+ itária de segurança da informação do Rio\; local\, inscrições e cham
+ ada de palestras serão anunciados no Instagram @bsidesrj.\nSite: https://
+ bsides.rio.br/\nFonte da data: https://bsides.rio.br/
+URL:https://bsides.rio.br/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hack-in-cariri-2027@eventos-infosec-privacidade-brasil
+DTSTAMP:20261214T000000Z
+LAST-MODIFIED:20261214T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Hack in Cariri 2027
+LOCATION:A divulgar\, Juazeiro do Norte/CE
+DESCRIPTION:Cibersegurança · Presencial · Inscrição pelo site\n4ª edi
+ ção da conferência hacker do Cariri cearense\, com palestras e CTF (tem
+ a "A Era da IA").\nSite: https://hackincariri.com.br/\nFonte da data: http
+ s://hackincariri.com.br/
+URL:https://hackincariri.com.br/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0xe-hacker-conference-2027@eventos-infosec-privacidade-brasil
+DTSTAMP:20261214T000000Z
+LAST-MODIFIED:20261214T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:0xE Hacker Conference 2027
+LOCATION:Maceió Atlantic Suites\, Maceió/AL
+DESCRIPTION:Cibersegurança · Presencial · Inscrição pelo Doity\n2ª ed
+ ição da conferência hacker de Maceió.\nSite: https://doity.com.br/0xe-
+ hacker-conference-2027\nFonte da data: https://doity.com.br/0xe-hacker-con
+ ference-2027
+URL:https://doity.com.br/0xe-hacker-conference-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gyn-hacker-conference-2027@eventos-infosec-privacidade-brasil
+DTSTAMP:20261214T000000Z
+LAST-MODIFIED:20261214T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:GYN Hacker Conference (GHC) 2027
+LOCATION:A anunciar\, Goiânia/GO
+DESCRIPTION:Cibersegurança · Presencial · Ingressos pela Hub Connect Eve
+ ntos\n2ª edição da conferência hacker da comunidade GYNSec\, com pales
+ tras\, CTF e workshops.\nChamada de palestras: https://gynhc.com.br/call-f
+ or-papers/\nSite: https://gynhc.com.br/\nFonte da data: https://gynhc.com.
+ br/
+URL:https://gynhc.com.br/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
