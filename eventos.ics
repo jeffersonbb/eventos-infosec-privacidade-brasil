@@ -10,23 +10,58 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:dpoday-2027@eventos-infosec-privacidade-brasil
-DTSTAMP:20261214T000000Z
-LAST-MODIFIED:20261214T000000Z
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:DPOday 2027
 LOCATION:Cubo Itaú (Vila Olímpia)\, São Paulo/SP
 DESCRIPTION:Privacidade · Presencial · Pago\nEncontro anual de DPOs e pro
  fissionais de privacidade organizado pela DPOnet no Dia Internacional da P
- roteção de Dados\; lote 2 (R$ 1.780) até 15/12/2026.\nSite: https://dpo
- day.com.br/\nFonte da data: https://dpoday.com.br/
+ roteção de Dados\; lote 2 encerrado em 15/12/2026\, consulte o valor atu
+ al no site.\nSite: https://dpoday.com.br/\nFonte da data: https://dpoday.c
+ om.br/
 URL:https://dpoday.com.br/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:oxum-hacker-conference-2027@eventos-infosec-privacidade-brasil
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Oxum Hacker Conference 2027
+LOCATION:Espaço Cultural Raul Chaves\, Faculdade de Direito da UFBA (Graç
+ a)\, Salvador/BA
+DESCRIPTION:Cibersegurança · Presencial · Inscrição pela Sympla\nConfe
+ rência hacker comunitária e sem fins lucrativos organizada pela Axé Sec
+ .\nSite: https://www.sympla.com.br/evento/oxum-hacker-conference-2027/3585
+ 321\nFonte da data: https://www.sympla.com.br/evento/oxum-hacker-conferenc
+ e-2027/3585321
+URL:https://www.sympla.com.br/evento/oxum-hacker-conference-2027/3585321
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:witsa-global-ai-summit-rio-2027@eventos-infosec-privacidade-brasil
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270218
+SUMMARY:WITSA Global AI Summit Rio 2027
+LOCATION:A divulgar\, Rio de Janeiro/RJ
+DESCRIPTION:Cibersegurança · Presencial · Venda de passes pelo Doity\nEv
+ ento geral de TI e inteligência artificial (Assespro-RJ/WITSA)\, com cont
+ eúdo de segurança de TI e resiliência cibernética\; congresso principa
+ l em 16 e 17/02.\nChamada de palestras: https://assespro.rio/aisummit#call
+ -for-speakers\nSite: https://assespro.rio/aisummit\nFonte da data: https:/
+ /assespro.rio/aisummit
+URL:https://assespro.rio/aisummit
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:secops-summit-2027@eventos-infosec-privacidade-brasil
-DTSTAMP:20261129T000000Z
-LAST-MODIFIED:20261129T000000Z
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270305
 SUMMARY:SecOps Summit 2027
@@ -39,8 +74,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:security-leaders-brasilia-2027@eventos-infosec-privacidade-brasil
-DTSTAMP:20261214T000000Z
-LAST-MODIFIED:20261214T000000Z
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:Security Leaders Brasília 2027
@@ -49,14 +84,14 @@ DESCRIPTION:Cibersegurança · Presencial · Gratuito para C-levels (creden
  cial VIP) e pago (credencial PASS)\nEdição regional do congresso Securit
  y Leaders para líderes de segurança da informação.\nSite: https://secu
  rityleaders.com.br/eventos/\nFonte da data: https://securityleaders.com.br
- /eventos/security-leaders-brasilia-2027/
+ /security-leaders/
 URL:https://securityleaders.com.br/eventos/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bsides-rio-2027@eventos-infosec-privacidade-brasil
-DTSTAMP:20261214T000000Z
-LAST-MODIFIED:20261214T000000Z
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:BSides Rio de Janeiro 2027
@@ -85,8 +120,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0xe-hacker-conference-2027@eventos-infosec-privacidade-brasil
-DTSTAMP:20261214T000000Z
-LAST-MODIFIED:20261214T000000Z
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:0xE Hacker Conference 2027
@@ -100,8 +135,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gyn-hacker-conference-2027@eventos-infosec-privacidade-brasil
-DTSTAMP:20261214T000000Z
-LAST-MODIFIED:20261214T000000Z
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:GYN Hacker Conference (GHC) 2027
@@ -116,16 +151,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cybersecgo-2027@eventos-infosec-privacidade-brasil
-DTSTAMP:20261129T000000Z
-LAST-MODIFIED:20261129T000000Z
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270508
 SUMMARY:CybersecGO 2027
 LOCATION:Centro de Convenções de Goiânia\, Goiânia/GO
 DESCRIPTION:Cibersegurança · Presencial · Pago\nConferência de ciberseg
- urança de Goiás\; 1º lote até 31/01/2027.\nChamada de palestras: https
- ://cybersecgo.com.br/ (prazo 28/02/2027)\nSite: https://cybersecgo.com.br/
- \nFonte da data: https://cybersecgo.com.br/
+ urança de Goiás\; 1º lote (R$ 249) até 31/01/2027.\nChamada de palestr
+ as: https://cybersecgo.com.br/call-for-papers/ (prazo 28/02/2027)\nSite: h
+ ttps://cybersecgo.com.br/\nFonte da data: https://cybersecgo.com.br/
 URL:https://cybersecgo.com.br/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -145,8 +180,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:web-summit-rio-2027@eventos-infosec-privacidade-brasil
-DTSTAMP:20261109T000000Z
-LAST-MODIFIED:20261109T000000Z
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
 DTSTART;VALUE=DATE:20270614
 DTEND;VALUE=DATE:20270618
 SUMMARY:Web Summit Rio 2027
@@ -173,16 +208,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gartner-seguranca-risco-brasil-2027@eventos-infosec-privacidade-brasil
-DTSTAMP:20261109T000000Z
-LAST-MODIFIED:20261109T000000Z
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
 DTSTART;VALUE=DATE:20270803
 DTEND;VALUE=DATE:20270805
 SUMMARY:Conferência Gartner Cibersegurança & Gestão de Risco 2027
 LOCATION:Hotel WTC Sheraton\, São Paulo/SP
 DESCRIPTION:Cibersegurança · Presencial · Pago\nSite: https://www.gartne
  r.com/pt-br/conferences/la/security-risk-management-brazil\nFonte da data:
-  https://www.helpnetsecurity.com/event/gartner-cybersecurity-risk-manageme
- nt-summit-2027-brazil/
+  https://www.gartner.com/en/conferences/la/security-risk-management-brazil
+ /exhibitors
 URL:https://www.gartner.com/pt-br/conferences/la/security-risk-management-b
  razil
 TRANSP:TRANSPARENT
@@ -204,24 +239,41 @@ URL:https://febrabantech.febraban.org.br/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mind-the-sec-2027@eventos-infosec-privacidade-brasil
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270917
+SUMMARY:Mind The Sec 2027
+LOCATION:Transamérica Expo Center\, São Paulo/SP
+DESCRIPTION:Cibersegurança · Presencial · Consulte o site\nMaior evento 
+ corporativo de segurança da informação da América Latina\; data public
+ ada por empresa participante\; pré-reserva e chamada de palestras 2027 no
+  site do evento.\nSite: https://www.mindthesec.com.br/\nFonte da data: htt
+ ps://www.guardsquare.com/events/mind-the-sec-2027
+URL:https://www.mindthesec.com.br/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:gartner-cio-brasil-2027@eventos-infosec-privacidade-brasil
-DTSTAMP:20261109T000000Z
-LAST-MODIFIED:20261109T000000Z
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
 DTSTART;VALUE=DATE:20270921
 DTEND;VALUE=DATE:20270924
-SUMMARY:Conferência Gartner CIO & IT Executive 2027
+SUMMARY:Gartner IT Symposium/Xpo 2027 (antiga Conferência CIO & IT Executi
+ ve)
 LOCATION:Sheraton São Paulo WTC Hotel\, São Paulo/SP
 DESCRIPTION:Cibersegurança · Presencial · Pago\nEvento de TI corporativa
   com trilha de segurança\, voltado a CIOs e executivos de TI.\nSite: http
- s://www.gartner.com/en/conferences/la/cio-brazil\nFonte da data: https://w
- ww.gartner.com/en/conferences/la/cio-brazil/venue-travel
-URL:https://www.gartner.com/en/conferences/la/cio-brazil
+ s://www.gartner.com/en/conferences/la/symposium-brazil\nFonte da data: htt
+ ps://www.gartner.com/en/conferences/la/symposium-brazil
+URL:https://www.gartner.com/en/conferences/la/symposium-brazil
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyber-security-summit-brasil-2027@eventos-infosec-privacidade-brasil
-DTSTAMP:20261129T000000Z
-LAST-MODIFIED:20261129T000000Z
+DTSTAMP:20261221T000000Z
+LAST-MODIFIED:20261221T000000Z
 DTSTART;VALUE=DATE:20271018
 DTEND;VALUE=DATE:20271020
 SUMMARY:Cyber Security Summit Brasil 2027

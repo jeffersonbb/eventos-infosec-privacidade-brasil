@@ -1,5 +1,5 @@
 {
-  "revisado_em": "2026-12-14",
+  "revisado_em": "2026-12-21",
   "eventos": [
     {
       "id": "dpoday-2027",
@@ -12,10 +12,45 @@
       "formato": "Presencial",
       "entrada": "Pago",
       "tema": "Privacidade",
-      "resumo": "Encontro anual de DPOs e profissionais de privacidade organizado pela DPOnet no Dia Internacional da Proteção de Dados; lote 2 (R$ 1.780) até 15/12/2026.",
+      "resumo": "Encontro anual de DPOs e profissionais de privacidade organizado pela DPOnet no Dia Internacional da Proteção de Dados; lote 2 encerrado em 15/12/2026, consulte o valor atual no site.",
       "site": "https://dpoday.com.br/",
       "fonte": "https://dpoday.com.br/",
-      "verificado_em": "2026-12-14"
+      "verificado_em": "2026-12-21"
+    },
+    {
+      "id": "oxum-hacker-conference-2027",
+      "nome": "Oxum Hacker Conference 2027",
+      "inicio": "2027-01-30",
+      "fim": "2027-01-30",
+      "cidade": "Salvador",
+      "uf": "BA",
+      "local": "Espaço Cultural Raul Chaves, Faculdade de Direito da UFBA (Graça)",
+      "formato": "Presencial",
+      "entrada": "Inscrição pela Sympla",
+      "tema": "Cibersegurança",
+      "resumo": "Conferência hacker comunitária e sem fins lucrativos organizada pela Axé Sec.",
+      "site": "https://www.sympla.com.br/evento/oxum-hacker-conference-2027/3585321",
+      "fonte": "https://www.sympla.com.br/evento/oxum-hacker-conference-2027/3585321",
+      "verificado_em": "2026-12-21"
+    },
+    {
+      "id": "witsa-global-ai-summit-rio-2027",
+      "nome": "WITSA Global AI Summit Rio 2027",
+      "inicio": "2027-02-15",
+      "fim": "2027-02-17",
+      "cidade": "Rio de Janeiro",
+      "uf": "RJ",
+      "local": "A divulgar",
+      "formato": "Presencial",
+      "entrada": "Venda de passes pelo Doity",
+      "tema": "Cibersegurança",
+      "resumo": "Evento geral de TI e inteligência artificial (Assespro-RJ/WITSA), com conteúdo de segurança de TI e resiliência cibernética; congresso principal em 16 e 17/02.",
+      "site": "https://assespro.rio/aisummit",
+      "fonte": "https://assespro.rio/aisummit",
+      "cfp": {
+        "url": "https://assespro.rio/aisummit#call-for-speakers"
+      },
+      "verificado_em": "2026-12-21"
     },
     {
       "id": "secops-summit-2027",
@@ -31,7 +66,7 @@
       "resumo": "Evento de segurança e tecnologia de Porto Alegre, com palcos simultâneos e feira.",
       "site": "https://secopssummit.com.br/",
       "fonte": "https://secopssummit.com.br/",
-      "verificado_em": "2026-11-29"
+      "verificado_em": "2026-12-21"
     },
     {
       "id": "security-leaders-brasilia-2027",
@@ -46,8 +81,8 @@
       "tema": "Cibersegurança",
       "resumo": "Edição regional do congresso Security Leaders para líderes de segurança da informação.",
       "site": "https://securityleaders.com.br/eventos/",
-      "fonte": "https://securityleaders.com.br/eventos/security-leaders-brasilia-2027/",
-      "verificado_em": "2026-12-14"
+      "fonte": "https://securityleaders.com.br/security-leaders/",
+      "verificado_em": "2026-12-21"
     },
     {
       "id": "bsides-rio-2027",
@@ -63,7 +98,7 @@
       "resumo": "Conferência comunitária de segurança da informação do Rio; local, inscrições e chamada de palestras serão anunciados no Instagram @bsidesrj.",
       "site": "https://bsides.rio.br/",
       "fonte": "https://bsides.rio.br/",
-      "verificado_em": "2026-12-14"
+      "verificado_em": "2026-12-21"
     },
     {
       "id": "hack-in-cariri-2027",
@@ -95,7 +130,7 @@
       "resumo": "2ª edição da conferência hacker de Maceió.",
       "site": "https://doity.com.br/0xe-hacker-conference-2027",
       "fonte": "https://doity.com.br/0xe-hacker-conference-2027",
-      "verificado_em": "2026-12-14"
+      "verificado_em": "2026-12-21"
     },
     {
       "id": "gyn-hacker-conference-2027",
@@ -111,7 +146,7 @@
       "resumo": "2ª edição da conferência hacker da comunidade GYNSec, com palestras, CTF e workshops.",
       "site": "https://gynhc.com.br/",
       "fonte": "https://gynhc.com.br/",
-      "verificado_em": "2026-12-14",
+      "verificado_em": "2026-12-21",
       "cfp": {
         "url": "https://gynhc.com.br/call-for-papers/"
       }
@@ -127,12 +162,12 @@
       "formato": "Presencial",
       "entrada": "Pago",
       "tema": "Cibersegurança",
-      "resumo": "Conferência de cibersegurança de Goiás; 1º lote até 31/01/2027.",
+      "resumo": "Conferência de cibersegurança de Goiás; 1º lote (R$ 249) até 31/01/2027.",
       "site": "https://cybersecgo.com.br/",
       "fonte": "https://cybersecgo.com.br/",
-      "verificado_em": "2026-11-29",
+      "verificado_em": "2026-12-21",
       "cfp": {
-        "url": "https://cybersecgo.com.br/",
+        "url": "https://cybersecgo.com.br/call-for-papers/",
         "prazo": "2027-02-28"
       }
     },
@@ -165,7 +200,7 @@
       "resumo": "Evento geral de tecnologia, com conteúdo de segurança e privacidade.",
       "site": "https://rio.websummit.com/",
       "fonte": "https://rio.websummit.com/",
-      "verificado_em": "2026-11-09"
+      "verificado_em": "2026-12-21"
     },
     {
       "id": "cybersecfest-sao-paulo-2027",
@@ -194,8 +229,8 @@
       "entrada": "Pago",
       "tema": "Cibersegurança",
       "site": "https://www.gartner.com/pt-br/conferences/la/security-risk-management-brazil",
-      "fonte": "https://www.helpnetsecurity.com/event/gartner-cybersecurity-risk-management-summit-2027-brazil/",
-      "verificado_em": "2026-11-09"
+      "fonte": "https://www.gartner.com/en/conferences/la/security-risk-management-brazil/exhibitors",
+      "verificado_em": "2026-12-21"
     },
     {
       "id": "febraban-tech-2027",
@@ -214,8 +249,24 @@
       "verificado_em": "2026-11-29"
     },
     {
+      "id": "mind-the-sec-2027",
+      "nome": "Mind The Sec 2027",
+      "inicio": "2027-09-14",
+      "fim": "2027-09-16",
+      "cidade": "São Paulo",
+      "uf": "SP",
+      "local": "Transamérica Expo Center",
+      "formato": "Presencial",
+      "entrada": "Consulte o site",
+      "tema": "Cibersegurança",
+      "resumo": "Maior evento corporativo de segurança da informação da América Latina; data publicada por empresa participante; pré-reserva e chamada de palestras 2027 no site do evento.",
+      "site": "https://www.mindthesec.com.br/",
+      "fonte": "https://www.guardsquare.com/events/mind-the-sec-2027",
+      "verificado_em": "2026-12-21"
+    },
+    {
       "id": "gartner-cio-brasil-2027",
-      "nome": "Conferência Gartner CIO & IT Executive 2027",
+      "nome": "Gartner IT Symposium/Xpo 2027 (antiga Conferência CIO & IT Executive)",
       "inicio": "2027-09-21",
       "fim": "2027-09-23",
       "cidade": "São Paulo",
@@ -224,9 +275,9 @@
       "entrada": "Pago",
       "tema": "Cibersegurança",
       "resumo": "Evento de TI corporativa com trilha de segurança, voltado a CIOs e executivos de TI.",
-      "site": "https://www.gartner.com/en/conferences/la/cio-brazil",
-      "fonte": "https://www.gartner.com/en/conferences/la/cio-brazil/venue-travel",
-      "verificado_em": "2026-11-09",
+      "site": "https://www.gartner.com/en/conferences/la/symposium-brazil",
+      "fonte": "https://www.gartner.com/en/conferences/la/symposium-brazil",
+      "verificado_em": "2026-12-21",
       "local": "Sheraton São Paulo WTC Hotel"
     },
     {
@@ -243,7 +294,7 @@
       "resumo": "11ª edição do encontro de líderes de segurança do Grupo Summit.",
       "site": "https://www.cybersecuritysummit.com.br/",
       "fonte": "https://www.cybersecuritysummit.com.br/en",
-      "verificado_em": "2026-11-29"
+      "verificado_em": "2026-12-21"
     },
     {
       "id": "nullbyte-2027",
@@ -296,14 +347,6 @@
       "site": "https://seminarioprivacidade.cgi.br/"
     },
     {
-      "nome": "Mind The Sec 2027",
-      "previsao": "Setembro (edição de 2026 de 15 a 17/09); pré-reserva e call for papers 2027 no site",
-      "cidade": "São Paulo",
-      "uf": "SP",
-      "tema": "Cibersegurança",
-      "site": "https://www.mindthesec.com.br/"
-    },
-    {
       "nome": "SBSeg 2027",
       "previsao": "Setembro (edição de 2026 em Búzios/RJ)",
       "cidade": "A definir",
@@ -344,12 +387,12 @@
       "site": "https://www.gov.br/anpd/"
     },
     {
-      "nome": "H2HC 2026",
-      "previsao": "Sem data confirmada; nenhuma data oficial da edição 2026 encontrada até 29/11/2026",
+      "nome": "H2HC 2027",
+      "previsao": "Sem previsão; nenhuma data oficial encontrada até 21/12/2026",
       "cidade": "São Paulo",
       "uf": "SP",
       "tema": "Cibersegurança",
-      "site": "https://eventos.justcyber.com.br/en/eventos/h2hc-2026"
+      "site": "https://h2hc.pages.dev/en/pages/about"
     },
     {
       "nome": "Security Leaders Nacional 2027",
@@ -382,6 +425,38 @@
       "uf": "SP",
       "tema": "Cibersegurança",
       "site": "https://eventos.justcyber.com.br/eventos/roadsec-2026/"
+    },
+    {
+      "nome": "BSides Vitória 2027",
+      "previsao": "Junho (o calendário global da BSides mostra duas datas: 05/06 e 20/06)",
+      "cidade": "Vitória",
+      "uf": "ES",
+      "tema": "Cibersegurança",
+      "site": "https://bsides.vix.br/"
+    },
+    {
+      "nome": "BSides Fortaleza 2027",
+      "previsao": "21/08 no calendário global da BSides; falta confirmação da organização local",
+      "cidade": "Fortaleza",
+      "uf": "CE",
+      "tema": "Cibersegurança",
+      "site": "https://bsides.org/event/bsides-fortaleza-2/"
+    },
+    {
+      "nome": "CISOXBrazil 2027",
+      "previsao": "30/09 segundo agregador; falta confirmação do organizador (edição de 2026 em 05/11)",
+      "cidade": "São Paulo",
+      "uf": "SP",
+      "tema": "Cibersegurança",
+      "site": "https://infosec-conferences.com/event/20270930-cisoxbrazil-2027/"
+    },
+    {
+      "nome": "Data Privacy Global Conference (DPGC) 2027",
+      "previsao": "Dezembro (edição de 2026 em 07 e 08/12); lista de espera aberta",
+      "cidade": "São Paulo",
+      "uf": "SP",
+      "tema": "Privacidade",
+      "site": "https://dpgconference.com.br/"
     }
   ]
 }
