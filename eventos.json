@@ -1,5 +1,5 @@
 {
-  "revisado_em": "2026-12-21",
+  "revisado_em": "2026-12-22",
   "eventos": [
     {
       "id": "dpoday-2027",
@@ -15,7 +15,7 @@
       "resumo": "Encontro anual de DPOs e profissionais de privacidade organizado pela DPOnet no Dia Internacional da Proteção de Dados; lote 2 encerrado em 15/12/2026, consulte o valor atual no site.",
       "site": "https://dpoday.com.br/",
       "fonte": "https://dpoday.com.br/",
-      "verificado_em": "2026-12-21"
+      "verificado_em": "2026-12-22"
     },
     {
       "id": "oxum-hacker-conference-2027",
@@ -31,7 +31,7 @@
       "resumo": "Conferência hacker comunitária e sem fins lucrativos organizada pela Axé Sec.",
       "site": "https://www.sympla.com.br/evento/oxum-hacker-conference-2027/3585321",
       "fonte": "https://www.sympla.com.br/evento/oxum-hacker-conference-2027/3585321",
-      "verificado_em": "2026-12-21"
+      "verificado_em": "2026-12-22"
     },
     {
       "id": "witsa-global-ai-summit-rio-2027",
@@ -50,7 +50,7 @@
       "cfp": {
         "url": "https://assespro.rio/aisummit#call-for-speakers"
       },
-      "verificado_em": "2026-12-21"
+      "verificado_em": "2026-12-22"
     },
     {
       "id": "secops-summit-2027",

@@ -24,7 +24,7 @@ O Google Agenda pode levar algumas horas para buscar as atualizações.
 ## Próximos eventos
 
 <!-- TABELA:INICIO -->
-_Última revisão das fontes: 21/12/2026 · 19 eventos com data confirmada._
+_Última revisão das fontes: 22/12/2026 · 19 eventos com data confirmada._
 
 ### Janeiro de 2027
 
